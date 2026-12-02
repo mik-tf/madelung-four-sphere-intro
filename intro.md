@@ -1,7 +1,8 @@
 ---
 title: 'Why do electrons fill shells in the n+l order? `\\[1.2ex]\large\itshape`{=latex} Introductory text to The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere'
+description: "An introduction, without needing equations, to the Madelung rule, the order in which the levels of an atom fill, and to how a four-dimensional sphere gives its groups of levels the perfect-square sizes 1, 1, 4, 4, 9, 9, in a model that does not derive real atoms. This version is a correction: it credits earlier work on the doubling."
 author: "Michaël Perreault"
-date: "2026-11-26"
+date: "2026-12-02"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -16,6 +17,10 @@ DOI of this text: [doi:10.5281/zenodo.24577116](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere* [Per26], by the same author. The paper has the proofs. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed or checked.
 
 One caution comes first, because the paper itself puts it first. This is about a **model**. It explains a neat piece of mathematics hiding inside a well-known model of the periodic table. It does not derive real atoms.
+
+# Correction (v1.0.3) {#correction}
+
+Version 1.0.2 said that the paper explains why each block size comes twice, 1, 1, 4, 4, 9, 9. The paper now says that it gives a geometric reading of this doubling, which Ostrovsky [Ost81], and Kitagawara and Barut [KB83], had described earlier. No result changes.
 
 # A puzzling rule
 
@@ -55,11 +60,11 @@ The paper proves that this describes the model exactly. The central object is th
 
 # Why the doubled squares
 
-There is one more result, and it explains the doubling $1, 1, 4, 4, 9, 9$. Each block, seen as a set of orbitals that can be rotated, looks exactly like a **hydrogen shell**: block $N$ has the same pieces as the shell $n = \lfloor (N+1)/2 \rfloor$ of hydrogen. Block 3 and block 4 are both a copy of hydrogen's shell 2, which has 4 orbitals. Each shell shows up twice, once for each sign of the mirror. This is **proved**.
+There is one more result, and it gives a geometric reading of the doubling $1, 1, 4, 4, 9, 9$ (Ostrovsky [Ost81], and Kitagawara and Barut [KB83], described the doubling earlier; the author has read only their abstracts). Each block, seen as a set of orbitals that can be rotated, looks exactly like a **hydrogen shell**: block $N$ has the same pieces as the shell $n = \lfloor (N+1)/2 \rfloor$ of hydrogen. Block 3 and block 4 are both a copy of hydrogen's shell 2, which has 4 orbitals. Each shell shows up twice, once for each sign of the mirror. This is **proved**.
 
 ![The block sizes, with the hydrogen shell each block looks like. Blocks come in pairs of equal size, one with each sign of the mirror.](figures/intro_fig3_sizes.png){width=62%}
 
-The paper is honest about what this does and does not say. It explains the doubling inside the model. It is a relabelling, and it does not by itself produce the hidden symmetry that Demkov and Ostrovsky asked for.
+The paper is honest about what this does and does not say. It gives a geometric reading of the doubling inside the model. It is a relabelling, and it does not by itself produce the hidden symmetry that Demkov and Ostrovsky asked for.
 
 # Why this particular model
 
@@ -73,9 +78,9 @@ Demkov and Ostrovsky wrote a whole family of models, labelled by a number $\mu$.
 
 # What is not there, and why that matters
 
-The paper proves a second statement in the other direction. The hidden symmetry that Demkov and Ostrovsky found for the other members of the family cannot act by simple moves of points of ordinary space. For every $\mu$ other than 1, the only moves of points that preserve the problem are rotations, mirror reflections, and the inversion. This is **proved**, and the proof is a short calculation. It rules out one kind of picture. It does not rule out the kind that hydrogen itself has, where the symmetry shows up after a transformation of the problem. So the question of the finite transformations that Demkov and Ostrovsky left open **stays open**. The paper lists it, with two other questions, as open.
+The paper proves a second statement in the other direction. The hidden symmetry that Demkov and Ostrovsky found, for the Madelung model ($\mu = 1/2$) and for the other members whose $\mu$ is a ratio of two whole numbers, all but one, cannot act by simple moves of points of ordinary space. For every $\mu$ other than 1, the only moves of points that preserve the problem are rotations, mirror reflections, and the inversion. The exception, $\mu = 1$, is Maxwell's fish-eye: there the problem lives on a 3-sphere, and the rotations of that sphere do act as moves of points of ordinary space. This is **proved**, and the proof is a short calculation. It rules out one kind of picture. It does not rule out the kind that hydrogen itself has, where the symmetry shows up after a transformation of the problem. So the question of the finite transformations that Demkov and Ostrovsky left open **stays open**. The paper lists it, with two other questions, as open.
 
-One more result is a closed formula, valid for every value of the strength, for the Green's function of the problem. It tells how a disturbance at one point is felt at another. It is **proved**, and its numbers have also been **checked by computer** at many test points, including all values off the levels.
+One more result is a closed formula, valid for every value of the strength except the levels themselves, for the Green's function of the problem. It tells how a disturbance at one point is felt at another. It is **proved**, and its numbers have also been **checked by computer** at a finite set of test values of the strength off the levels.
 
 # What was checked and how
 
@@ -83,7 +88,7 @@ Every number in the paper, such as the block sizes, the levels of the family, th
 
 # What this note does not do
 
-It does not prove anything. It does not derive real atoms, and the paper does not either. Three things are put in by hand and not derived: the factor of 2 electrons per orbital, the particular Tietz form of the nuclear field, the one that is unchanged by the inversion, and the idea of ordering the levels by the strength at zero energy. The Madelung rule itself is known to fail for very heavy atoms [BFHS25]. The novelty claims are all of the form "to our knowledge, in the sources we could consult", and the paper names the earlier works that bear on them.
+It does not prove anything. It does not derive real atoms, and the paper does not either. Three things are put in by hand and not derived: the factor of 2 electrons per orbital, the particular Tietz form of the nuclear field, the one that is unchanged by the inversion, and the idea of ordering the levels by the strength at zero energy. The Madelung rule itself is known to fail for very heavy atoms [BFHS25]. The paper states its novelty claims together with the sources it checked, and names the earlier works that bear on them.
 
 # Where to go next
 
@@ -118,5 +123,9 @@ DOI: [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163)
 [DO72] Yu. N. Demkov and V. N. Ostrovsky, *n+l filling rule in the periodic system and focusing potentials*, Sov. Phys. JETP 35 (1972) 66-69.
 
 [Fock35] V. Fock, *Zur Theorie des Wasserstoffatoms*, Z. Phys. 98 (1935) 145-154, [doi:10.1007/BF01336904](https://doi.org/10.1007/BF01336904).
+
+[KB83] Y. Kitagawara and A. O. Barut, *Period doubling in the n+l filling rule and dynamical symmetry of the Demkov-Ostrovsky atomic model*, J. Phys. B 16 (1983) 3305-3327, [doi:10.1088/0022-3700/16/18/006](https://doi.org/10.1088/0022-3700/16/18/006).
+
+[Ost81] V. N. Ostrovsky, *Dynamic symmetry of atomic potential*, J. Phys. B 14 (1981) 4425-4439, [doi:10.1088/0022-3700/14/23/008](https://doi.org/10.1088/0022-3700/14/23/008).
 
 [Per26] M. Perreault, *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere*, 2026, Zenodo. [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163).

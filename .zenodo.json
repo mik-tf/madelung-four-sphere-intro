@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>A plain-language introduction to a research paper on the Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim.</p>",
+  "description": "<p>A plain-language introduction to a research paper on the Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. This version is a correction: it credits earlier work on the doubling.</p>",
   "keywords": [
     "Madelung rule",
     "Demkov-Ostrovsky",
@@ -17,7 +17,7 @@
     "four-sphere"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24522163",
