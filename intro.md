@@ -2,7 +2,7 @@
 title: 'Why do electrons fill shells in the n+l order? `\\[1.2ex]\large\itshape`{=latex} Introductory text to The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere'
 description: "An introduction, without needing equations, to the Madelung rule, the order in which the levels of an atom fill, and to how a four-dimensional sphere gives its groups of levels the perfect-square sizes 1, 1, 4, 4, 9, 9, in a model that does not derive real atoms. This version is a correction: it credits earlier work on the doubling."
 author: "Michaël Perreault"
-date: "2026-12-02"
+date: "2026-12-05"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -21,6 +21,8 @@ One caution comes first, because the paper itself puts it first. This is about a
 # Correction (v1.0.3) {#correction}
 
 Version 1.0.2 said that the paper explains why each block size comes twice, 1, 1, 4, 4, 9, 9. The paper now says that it gives a geometric reading of this doubling, which Ostrovsky [Ost81], and Kitagawara and Barut [KB83], had described earlier. No result changes.
+
+Version 1.0.4 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.
 
 # A puzzling rule
 
@@ -98,7 +100,7 @@ It does not prove anything. It does not derive real atoms, and the paper does no
 
 # Use of AI {-}
 
-Claude (Anthropic) was used in November 2026, under the author's direction, for drafting, figures and checks.
+Claude (Anthropic) was used in November and December 2026, under the author's direction, for drafting, figures and checks.
 
 # Read the research paper {-}
 
