@@ -2,7 +2,7 @@
 title: 'Why do electrons fill shells in the n+l order? `\\[1.2ex]\large\itshape`{=latex} Introductory text to The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere'
 description: "An introduction, without needing equations, to the Madelung rule, the order in which the levels of an atom fill, and to how a four-dimensional sphere gives its groups of levels the perfect-square sizes 1, 1, 4, 4, 9, 9, in a model that does not derive real atoms. This version is a correction: it credits earlier work on the doubling."
 author: "Michaël Perreault"
-date: "2026-12-05"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -17,12 +17,6 @@ DOI of this text: [doi:10.5281/zenodo.24577116](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere* [Per26], by the same author. The paper has the proofs. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed or checked.
 
 One caution comes first, because the paper itself puts it first. This is about a **model**. It explains a neat piece of mathematics hiding inside a well-known model of the periodic table. It does not derive real atoms.
-
-# Correction (v1.0.3) {#correction}
-
-Version 1.0.2 said that the paper explains why each block size comes twice, 1, 1, 4, 4, 9, 9. The paper now says that it gives a geometric reading of this doubling, which Ostrovsky [Ost81], and Kitagawara and Barut [KB83], had described earlier. No result changes.
-
-Version 1.0.4 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.
 
 # A puzzling rule
 
@@ -54,11 +48,11 @@ The link between the two is an old trick called the **Kustaanheimo-Stiefel map**
 
 The paper proves that this describes the model exactly. The central object is the **conformal Laplacian**, the standard operator that gives the vibrations of a sphere, and the model is that operator on the circle-invariant functions of the 4-sphere. With this one fact, three things follow, and each is **proved**.
 
+![A sphere standing in for the 4-sphere, which cannot be drawn. The two poles are the nucleus and the point at infinity. The inversion of Demkov and Ostrovsky is the mirror in the equator, which swaps the two poles.](figures/intro_fig2_sphere.png){width=58%}
+
 - **The levels.** The allowed values of the tuned strength are $Z_N = N(N+1)/(2R)$ for $N = 1, 2, 3, \dots$, with nothing else.
 - **The block sizes.** The vibrations of the 4-sphere come in groups, one for each degree. Keeping only the circle-invariant ones leaves $1, 1, 4, 4, 9, 9, \dots$ in the successive groups. This is the Madelung count, with the labels $n + l = N$ attached. An independent computer count by exact linear algebra gives $1, 1, 4, 4, 9, 9, 16, 16, 25$.
 - **The mirror.** Demkov and Ostrovsky had also noted an inversion symmetry: turning the space inside out around a sphere of radius $R$ maps a solution to a solution. On the 4-sphere this is the plain mirror reflection that swaps the two poles, the nucleus and the far-away point at infinity. It multiplies block $N$ by the sign $+1$ or $-1$, alternately.
-
-![A sphere standing in for the 4-sphere, which cannot be drawn. The two poles are the nucleus and the point at infinity. The inversion of Demkov and Ostrovsky is the mirror in the equator, which swaps the two poles.](figures/intro_fig2_sphere.png){width=58%}
 
 # Why the doubled squares
 
@@ -72,11 +66,11 @@ The paper is honest about what this does and does not say. It gives a geometric 
 
 Demkov and Ostrovsky wrote a whole family of models, labelled by a number $\mu$. The Madelung rule is the member $\mu = 1/2$. What is special about it? The paper answers in three ways, each **proved**.
 
+![A cut through the four-dimensional shape for three members of the family. Only $\mu = 1/2$ has no point at the poles. The picture is a profile and not a true drawing of the shape.](figures/intro_fig4_spindle.png){width=65%}
+
 - **It is the smooth one.** The four-dimensional picture of every member of the family is a sphere with a pointed tip at each pole, like a spindle. The tips are sharp for every $\mu$ except $1/2$. Only at $\mu = 1/2$ does the shape close up smoothly into a round sphere.
 - **It is the only one with a bare Coulomb core.** Near the nucleus, the pull is the plain one-over-distance pull of electric charge only for $\mu = 1/2$.
 - **It is the last one with a single clean dynamics.** For $\mu \le 1/2$ the equations have exactly one meaningful way to be solved. Above that, one has to choose.
-
-![A cut through the four-dimensional shape for three members of the family. Only $\mu = 1/2$ has no point at the poles. The picture is a profile and not a true drawing of the shape.](figures/intro_fig4_spindle.png){width=65%}
 
 # What is not there, and why that matters
 
@@ -131,3 +125,9 @@ DOI: [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163)
 [Ost81] V. N. Ostrovsky, *Dynamic symmetry of atomic potential*, J. Phys. B 14 (1981) 4425-4439, [doi:10.1088/0022-3700/14/23/008](https://doi.org/10.1088/0022-3700/14/23/008).
 
 [Per26] M. Perreault, *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere*, 2026, Zenodo. [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163).
+
+# Correction (v1.0.3) {#correction}
+
+Version 1.0.2 said that the paper explains why each block size comes twice, 1, 1, 4, 4, 9, 9. The paper now says that it gives a geometric reading of this doubling, which Ostrovsky [Ost81], and Kitagawara and Barut [KB83], had described earlier. No result changes.
+
+Version 1.0.4 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.

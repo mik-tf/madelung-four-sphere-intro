@@ -10,4 +10,4 @@ Source: [intro.md](intro.md). PDF: [why-do-electrons-fill-shells-in-the-n-plus-l
 
 ## Cite as
 
-Perreault, M. Why do electrons fill shells in the n+l order? Introductory text to The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere, version 1.0.4. https://github.com/mik-tf/madelung-four-sphere-intro (DOI: [10.5281/zenodo.24577116](https://doi.org/10.5281/zenodo.24577116) (all versions; v1.0 is [10.5281/zenodo.24577117](https://doi.org/10.5281/zenodo.24577117))). See [CITATION.cff](CITATION.cff).
+Perreault, M. Why do electrons fill shells in the n+l order? Introductory text to The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere, version 1.0.5. https://github.com/mik-tf/madelung-four-sphere-intro (DOI: [10.5281/zenodo.24577116](https://doi.org/10.5281/zenodo.24577116) (all versions; v1.0 is [10.5281/zenodo.24577117](https://doi.org/10.5281/zenodo.24577117))). See [CITATION.cff](CITATION.cff).
